@@ -1,5 +1,5 @@
 
-import { ArrowRight, BookOpen, } from 'lucide-react'
+import { ArrowRight, BookOpen, ChevronDown } from 'lucide-react'
 
 const books = [
   {
@@ -172,12 +172,27 @@ const Publications = () => {
               </p>
             </div>
             <div className="mt-3 flex flex-wrap items-start gap-1">
-              <a
-                href="#"
-                className="inline-flex items-center gap-2 bg-[#4338ca] px-6 py-4 font-semibold text-white hover:bg-[#3730a3]"
-              >
-                Purchase Book <ArrowRight aria-hidden="true" size={9} />
-              </a>
+              <details className="group relative">
+                <summary className="inline-flex cursor-pointer list-none items-center gap-2 bg-[#4338ca] px-6 py-4 font-semibold text-white hover:bg-[#3730a3] [&::-webkit-details-marker]:hidden">
+                  Purchase Book
+                  <ChevronDown aria-hidden="true" size={16} />
+                </summary>
+                <div className="absolute left-0 z-10 mt-1 min-w-full border border-[#c7d2fe] bg-white py-1 shadow-lg">
+                  {/* <a
+                    href="#"
+                    className="block px-4 py-2 font-semibold text-[#3730a3] hover:bg-[#eef2ff]"
+                  >
+                    Amazon
+                  </a> */}
+                  <a
+                    href=" https://selar.com/762s7916o8"
+                    target="_blank" rel='noopener noreferrer'
+                    className="block px-4 py-2 font-semibold text-[#3730a3] hover:bg-[#eef2ff]"
+                  >
+                    Selar
+                  </a>
+                </div>
+              </details>
               <details className="group">
                 <summary className="cursor-pointer list-none border border-[#4338ca] px-6 py-4 font-semibold text-[#3730a3] hover:bg-white/60 [&::-webkit-details-marker]:hidden">
                   Read Sample Chapter
