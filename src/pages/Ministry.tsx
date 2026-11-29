@@ -248,20 +248,18 @@ const Ministry = () => {
           </div>
 
           <div className="mt-12 flex flex-col justify-center gap-4 sm:flex-row">
-            <a
+            <button
               className="inline-flex min-h-14 items-center justify-center gap-2 bg-[#c2410c] px-8 font-semibold text-white hover:bg-[#9a3412]"
-              href="#"
-              // target="_blank"
-              // rel="noopener noreferrer"
+              onClick={() => window.alert('This feature is in production and will soon be implemented.')}
             >
               Give Now <ArrowRight aria-hidden="true" size={16} />
-            </a>
-            <a
+            </button>
+            <button
               className="inline-flex min-h-14 items-center justify-center gap-2 border border-[#c2410c] px-8 font-semibold text-[#c2410c] hover:bg-[#fff7ed]"
-              href="mailto:blessedgeneration2002@gmail.com?subject=Ministry%20Partnership"
+              onClick={() => window.alert('This feature is in production and will soon be implemented.')}
             >
               Partner With Us <ArrowRight aria-hidden="true" size={16} />
-            </a>
+            </button>
           </div>
 
           <p className="mt-8 text-center text-sm leading-6 text-slate-600">

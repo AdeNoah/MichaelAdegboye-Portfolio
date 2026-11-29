@@ -214,7 +214,10 @@ const Home = () => {
                             Whether through one-time gifts or ongoing partnership, every contribution makes a meaningful difference in reaching people with hope and practical solutions.
                         </p>
                         <div className="flex flex-col gap-4 sm:flex-row">
-                            <button className="flex items-center justify-center gap-2 bg-[#d97706] px-8 py-4 font-semibold text-white">
+                            <button
+                                onClick={() => window.alert('This feature is in production and will soon be implemented.')}
+                                className="flex items-center justify-center gap-2 bg-[#d97706] px-8 py-4 font-semibold text-white"
+                            >
                                 Give Now <MoveRight size={24} aria-hidden="true" />
                             </button>
                             <Link to="/ministry" className="flex items-center justify-center gap-2 border border-[#d97706] px-8 py-4 font-semibold text-[#d97706]">
